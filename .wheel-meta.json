@@ -1,0 +1,19 @@
+{
+  "wheel_id": 144,
+  "structure": "umbrella",
+  "slug": "brisbanehomeloanbroker-152",
+  "project": "home-loan-broker-brisbane-ff271e3c47f2f427879e57d462cd11b53238f",
+  "parent_t1_ref": "brisbanehomeloanbroker-001",
+  "node_role": "buffer",
+  "money_target": "brisbanehomeloanbroker.com.au",
+  "primary_kw": "home loan broker brisbane",
+  "intended_url": "http://home-loan-broker-brisbane-ff271e3c47f2f427879e57d462cd11b53238f.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "writeback_nonce": "2bb5d19bee9524f0",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/brisbanehomeloanbroker-001/",
+      "anchor": "home loan broker brisbane",
+      "rel": "follow"
+    }
+  ]
+}
